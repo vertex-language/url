@@ -9,6 +9,16 @@ URLs for Vertex, parsed the way browsers parse them.
 
 ## Installation
 
+Install Vertex, if you haven't yet:
+
+```bash
+curl -fsSL https://vertex-language.github.io/install.sh | sh
+```
+
+On Windows, run `irm https://vertex-language.github.io/install.ps1 | iex` in PowerShell.
+
+Then add `url` to your module:
+
 ```bash
 vertex add url --git https://github.com/vertex-language/url
 ```
