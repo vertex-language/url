@@ -24,13 +24,15 @@ irm https://vertex-language.github.io/install.ps1 | iex
 Then add `url` to your module:
 
 ```bash
-vertex add url --git https://github.com/vertex-language/url
+vertex add url
 ```
 
-That writes this line to your `vs.mod`:
+That adds this entry to your `vs.mod`:
 
-```
-require url git https://github.com/vertex-language/url
+```pkl
+deps {
+    url = "*"
+}
 ```
 
 ## Run the examples
